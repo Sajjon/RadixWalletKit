@@ -209,7 +209,7 @@ mod tests {
     fn invalid_entity_type() {
         assert_eq!(
             IdentityAddress::try_from_bech32(
-                "account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease"
+                "account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl"
             ),
             Err(CommonError::MismatchingEntityTypeWhileDecodingAddress)
         )
@@ -236,7 +236,7 @@ mod tests {
     #[test]
     fn json_roundtrip_fails_for_invalid() {
         assert_json_value_fails::<IdentityAddress>(
-            json!("account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease")
+            json!("account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl")
         );
         assert_json_value_fails::<IdentityAddress>(
             json!("identity_rdx12tgzjrz9u0xz4l28vf04hz87eguclmfaq4d2p8f8lv7zg9ssnzkuxx")

@@ -197,7 +197,7 @@ mod shared_accounts_tests {
     fn debug() {
         assert_eq!(
             format!("{:?}", SUT::placeholder()),
-            "Exactly: 2 - shared ids: [account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease, account_rdx16yf8jxxpdtcf4afpj5ddeuazp2evep7quuhgtq28vjznee08master]"
+            "Exactly: 2 - shared ids: [account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl, account_rdx16yf8jxxpdtcf4afpj5ddeuazp2evep7quuhgtq28vjznee08master]"
         );
     }
 
@@ -213,7 +213,7 @@ mod shared_accounts_tests {
 		    		"quantity": 2
 		    	},
 		    	"ids": [
-		    		"account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease",
+					"account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl",
 		    		"account_rdx16yf8jxxpdtcf4afpj5ddeuazp2evep7quuhgtq28vjznee08master"
 		    	]
 		    }

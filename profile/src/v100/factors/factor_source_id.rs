@@ -154,7 +154,7 @@ mod tests {
             {
                 "fromAddress": {
                     "kind": "trustedContact",
-                    "body": "account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease"
+                    "body": "account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl"
                 },
                 "discriminator" : "fromAddress"
             }

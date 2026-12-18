@@ -20,12 +20,12 @@ use crate::prelude::*;
 pub struct AccountAddress {
     /// Human readable address of an account. Always starts with `"account_"``, for example:
     ///
-    /// `account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease`
+    /// `account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl`
     ///
     /// Most commonly the user will see this address in its abbreviated
     /// form which is:
     ///
-    /// `acco...please`
+    /// `acco...7s02rl`
     ///
     /// Addresses are checksummed, as per Bech32. **Only** *Account* addresses starts with
     /// the prefix `account_`.
@@ -56,11 +56,11 @@ pub fn new_account_address_from(
 ///
 /// The abbreviated form returns:
 ///
-/// `acco...please`
+/// `acco...7s02rl`
 ///
 /// For the account address:
 ///
-/// `account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease`
+/// `account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl`
 ///
 #[uniffi::export]
 pub fn account_address_to_short(address: &AccountAddress) -> String {
@@ -78,11 +78,11 @@ impl AccountAddress {
     ///
     /// The abbreviated form returns:
     ///
-    /// `acco...please`
+    /// `acco...7s02rl`
     ///
     /// For the account address:
     ///
-    /// `account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease`
+    /// `account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl`
     ///
     pub fn short(&self) -> String {
         let suffix = suffix_str(6, &self.address);
@@ -137,7 +137,7 @@ impl AccountAddress {
     /// A placeholder used to facilitate unit tests.
     pub fn placeholder_mainnet() -> Self {
         let address = AccountAddress::try_from_bech32(
-            "account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease",
+            "account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl",
         )
         .unwrap();
         assert_eq!(address.network_id, NetworkID::Mainnet);
@@ -203,7 +203,7 @@ mod tests {
     #[test]
     fn try_from_bech32() {
         assert!(AccountAddress::try_from_bech32(
-            "account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease",
+            "account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl",
         )
         .is_ok());
     }
@@ -221,12 +221,12 @@ mod tests {
     #[test]
     fn format() {
         let a = AccountAddress::try_from_bech32(
-            "account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease",
+            "account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl",
         )
         .unwrap();
         assert_eq!(
             format!("{}", a),
-            "account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease"
+            "account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl"
         );
     }
 
@@ -269,7 +269,7 @@ mod tests {
     #[test]
     fn network_id() {
         let sut = AccountAddress::try_from_bech32(
-            "account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease",
+            "account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl",
         )
         .unwrap();
         assert_eq!(sut.network_id, NetworkID::Mainnet);
@@ -278,10 +278,10 @@ mod tests {
     #[test]
     fn short() {
         let sut: AccountAddress = AccountAddress::try_from_bech32(
-            "account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease",
+            "account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl",
         )
         .unwrap();
-        assert_eq!(sut.short(), "acco...please");
+        assert_eq!(sut.short(), "acco...7s02rl");
     }
 
     #[test]
@@ -294,7 +294,7 @@ mod tests {
 
     #[test]
     fn invalid_checksum() {
-        let s = "account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3apleasx";
+        let s = "account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rq";
         assert_eq!(
             AccountAddress::try_from_bech32(s),
             Err(CommonError::FailedToDecodeAddressFromBech32(s.to_owned()))
@@ -303,7 +303,7 @@ mod tests {
 
     #[test]
     fn invalid_entity_type() {
-        let s = "identity_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease";
+        let s = "identity_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl";
         assert_eq!(
             AccountAddress::try_from_bech32(s),
             Err(CommonError::FailedToDecodeAddressFromBech32(s.to_owned()))
@@ -313,13 +313,13 @@ mod tests {
     #[test]
     fn json_roundtrip() {
         let a: AccountAddress =
-            "account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease"
+            "account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl"
                 .parse()
                 .unwrap();
 
         assert_json_value_eq_after_roundtrip(
             &a,
-            json!("account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease"),
+            json!("account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl"),
         );
         assert_json_roundtrip(&a);
         assert_json_value_ne_after_roundtrip(
@@ -355,10 +355,10 @@ mod uniffi_tests {
     #[test]
     fn short() {
         let sut: AccountAddress = AccountAddress::try_from_bech32(
-            "account_rdx16xlfcpp0vf7e3gqnswv8j9k58n6rjccu58vvspmdva22kf3aplease",
+            "account_rdx16xqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq7s02rl",
         )
         .unwrap();
-        assert_eq!(account_address_to_short(&sut), "acco...please");
+        assert_eq!(account_address_to_short(&sut), "acco...7s02rl");
     }
 
     #[test]
