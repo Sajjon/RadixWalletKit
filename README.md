@@ -47,3 +47,7 @@ Treat the placeholders as test data only.
 - [Profile input and output](profile/src/wallet/wallet_profile_io.rs)
 - [Storage interface](profile/src/wallet/secure_storage/secure_storage.rs)
 - [In-memory storage for tests](profile/src/wallet/secure_storage/ephemeral_secure_storage.rs)
+
+## Language bindings
+
+[UniFFI definitions](profile/src/radix_wallet_kit.udl) describe the foreign-language interface.
