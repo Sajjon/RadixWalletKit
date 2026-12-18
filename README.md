@@ -15,3 +15,5 @@ Start with [lib.rs](profile/src/lib.rs) for the module layout and the types expo
 [ProfileSnapshotVersion](profile/src/profilesnapshot_version.rs) identifies the JSON snapshot format.
 The [v100 module](profile/src/v100/mod.rs) groups the version 100 data types.
 Read [profile.rs](profile/src/v100/profile.rs) to see how those types fit together.
+
+Compare the model with the [version 100 fixture](profile/tests/vectors/fixtures/only_plaintext_profile_snapshot_version_100.json).
