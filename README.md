@@ -60,3 +60,4 @@ Compare them with the [Kotlin tests](profile/tests/uniffi/bindings/test_account_
 ## Reproducing tests
 
 The [vector tests](profile/tests/vectors/main.rs) use [JSON fixtures](profile/tests/vectors/fixtures).
+The [toolchain file](rust-toolchain.toml) pins Rust to `nightly-2024-01-11`.
