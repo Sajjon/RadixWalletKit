@@ -38,3 +38,7 @@ The [decoding helper](profile/src/v100/address/decode_address_helper.rs) handles
 The account display helper keeps the first four and last six characters.
 Use the full address for parsing and serialization.
 Treat the placeholders as test data only.
+
+## Wallet operations
+
+[Wallet](profile/src/wallet/wallet.rs) is the entry point for the wallet implementation.
