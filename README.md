@@ -17,3 +17,5 @@ The [v100 module](profile/src/v100/mod.rs) groups the version 100 data types.
 Read [profile.rs](profile/src/v100/profile.rs) to see how those types fit together.
 
 Compare the model with the [version 100 fixture](profile/tests/vectors/fixtures/only_plaintext_profile_snapshot_version_100.json).
+
+- [Header](profile/src/v100/header/mod.rs) groups profile identifiers, device information and content hints.
