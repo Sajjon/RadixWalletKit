@@ -36,3 +36,4 @@ See [EntityAddress](profile/src/v100/address/entity_address.rs) for the shared i
 The [decoding helper](profile/src/v100/address/decode_address_helper.rs) handles address decoding.
 
 The account display helper keeps the first four and last six characters.
+Use the full address for parsing and serialization.
