@@ -27,3 +27,5 @@ Compare the model with the [version 100 fixture](profile/tests/vectors/fixtures/
 ## Addresses
 
 The [address module](profile/src/v100/address/mod.rs) separates address types by entity.
+
+- [Account addresses](profile/src/v100/address/account_address.rs)
