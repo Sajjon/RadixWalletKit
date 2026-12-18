@@ -34,3 +34,5 @@ The [address module](profile/src/v100/address/mod.rs) separates address types by
 
 See [EntityAddress](profile/src/v100/address/entity_address.rs) for the shared interface.
 The [decoding helper](profile/src/v100/address/decode_address_helper.rs) handles address decoding.
+
+The account display helper keeps the first four and last six characters.
