@@ -30,3 +30,4 @@ The [address module](profile/src/v100/address/mod.rs) separates address types by
 
 - [Account addresses](profile/src/v100/address/account_address.rs)
 - [Identity addresses](profile/src/v100/address/identity_address.rs)
+- [Resource addresses](profile/src/v100/address/resource_address.rs)
