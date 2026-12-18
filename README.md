@@ -20,3 +20,4 @@ Compare the model with the [version 100 fixture](profile/tests/vectors/fixtures/
 
 - [Header](profile/src/v100/header/mod.rs) groups profile identifiers, device information and content hints.
 - [Networks](profile/src/v100/networks/profile_networks.rs) collects the profiles for individual networks.
+- [Network](profile/src/v100/networks/network/mod.rs) groups accounts, personas and authorized dApps.
