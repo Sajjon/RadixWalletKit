@@ -8,3 +8,4 @@ Use this archive to read the original Rust wallet code and its tests.
 
 The [workspace manifest](Cargo.toml) lists the Rust crates.
 The [profile crate](profile/Cargo.toml) contains the wallet model and its bindings.
+Start with [lib.rs](profile/src/lib.rs) for the module layout.
