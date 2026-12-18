@@ -22,3 +22,4 @@ Compare the model with the [version 100 fixture](profile/tests/vectors/fixtures/
 - [Networks](profile/src/v100/networks/profile_networks.rs) collects the profiles for individual networks.
 - [Network](profile/src/v100/networks/network/mod.rs) groups accounts, personas and authorized dApps.
 - [App preferences](profile/src/v100/app_preferences/mod.rs) defines wallet settings.
+- [Factors](profile/src/v100/factors/mod.rs) covers factor sources and instances.
