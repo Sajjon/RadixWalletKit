@@ -19,3 +19,4 @@ Read [profile.rs](profile/src/v100/profile.rs) to see how those types fit togeth
 Compare the model with the [version 100 fixture](profile/tests/vectors/fixtures/only_plaintext_profile_snapshot_version_100.json).
 
 - [Header](profile/src/v100/header/mod.rs) groups profile identifiers, device information and content hints.
+- [Networks](profile/src/v100/networks/profile_networks.rs) collects the profiles for individual networks.
