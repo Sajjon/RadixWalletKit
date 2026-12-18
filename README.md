@@ -56,3 +56,7 @@ See [uniffi.toml](profile/uniffi.toml) for binding configuration.
 
 The [Swift account tests](profile/tests/uniffi/bindings/test_account_address.swift) illustrate calls from Swift.
 Compare them with the [Kotlin tests](profile/tests/uniffi/bindings/test_account_address.kts).
+
+## Reproducing tests
+
+The [vector tests](profile/tests/vectors/main.rs) use [JSON fixtures](profile/tests/vectors/fixtures).
