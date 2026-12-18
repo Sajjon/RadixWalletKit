@@ -51,3 +51,4 @@ Treat the placeholders as test data only.
 ## Language bindings
 
 [UniFFI definitions](profile/src/radix_wallet_kit.udl) describe the foreign-language interface.
+The [build script](profile/build.rs) generates the Rust scaffolding.
