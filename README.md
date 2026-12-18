@@ -44,3 +44,4 @@ Treat the placeholders as test data only.
 [Wallet](profile/src/wallet/wallet.rs) is the entry point for the wallet implementation.
 
 - [Account operations](profile/src/wallet/wallet_accounts.rs)
+- [Profile input and output](profile/src/wallet/wallet_profile_io.rs)
