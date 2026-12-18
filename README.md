@@ -33,3 +33,4 @@ The [address module](profile/src/v100/address/mod.rs) separates address types by
 - [Resource addresses](profile/src/v100/address/resource_address.rs)
 
 See [EntityAddress](profile/src/v100/address/entity_address.rs) for the shared interface.
+The [decoding helper](profile/src/v100/address/decode_address_helper.rs) handles address decoding.
